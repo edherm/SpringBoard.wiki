@@ -74,8 +74,10 @@
 | author_id   | integer   | null:false                       |
 | timestamps  | datetime  |                                  |
 
-### Possible join tables include: 
-* subscriptions to todo items, todo lists, messages, schedule
-* assigned todo items
-* 1 for each element's discussion thread
+## Poloymorphic Associations:
+* subscribable to todo items, todo lists, messages, schedule
+* assignable to todo items, todo lists, messages, schedule
+* commentable on todo items, todo lists, messages, schedule
+
+## Recent Updates Displayed at bottom of page
 * Project Activity from timestamps info
