@@ -3,5 +3,5 @@ Welcome to the SpringBoard wiki!
 
 # SpringBoard Design Documents
 
-* MVP list
+* [MVP List](https://github.com/edherm/SpringBoard/wiki/MVP-List)
 * Schema
