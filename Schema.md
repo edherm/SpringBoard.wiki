@@ -63,15 +63,6 @@
 | timestamps  | datetime  |                                  |
 
 ## Poloymorphic Associations:
-### subscriptions
-| column name  | data type | info                             |
-|--------------|-----------|----------------------------------|
-| id           | integer   | null:false, unique:true, indexed |
-| user_id      | integer   | null:false, indexed              |
-| _subscribable_ | reference | polymorphic: true              |
-| timestamps  | datetime  |                                  |
-* projects, events and comments are _subscribable_
-
 ### assignments
 | column name | data type | info                             |
 |-------------|-----------|----------------------------------|
@@ -90,6 +81,15 @@
 | _commentable_ | reference | polymorphic: true                |
 | timestamps  | datetime  |                                  |
 * todo lists, todo items, messages, and events are _commentable_
+
+### subscriptions
+| column name  | data type | info                             |
+|--------------|-----------|----------------------------------|
+| id           | integer   | null:false, unique:true, indexed |
+| user_id      | integer   | null:false, indexed              |
+| _subscribable_ | reference | polymorphic: true              |
+| timestamps  | datetime  |                                  |
+* anything that is _commentable_ is _subscribable_
 
 ### boosts
 | column name | data type | info                             |
