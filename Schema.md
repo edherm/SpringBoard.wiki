@@ -26,7 +26,6 @@
 | name        | string    | null:false, indexed              |
 | details     | text      |                                  |
 | author_id   | integer   | null:false, indexed              |
-| follower_id | integer   | indexed                          |
 | timestamps  | datetime  |                                  |
 
 ### todo_items
@@ -34,10 +33,9 @@
 |-------------|-----------|----------------------------------|
 | id          | integer   | null:false, unique:true, indexed |
 | description | string    | null:false, indexed              |
-| assigned_id | integer   | indexed                          |
 | author_id   | integer   | null:false, indexed              |
 | notes       | string    |                                  |
-| due         | datetime  |                                  |
+| due         | integer  |  foreign key (points to event), indexed    |
 | complete    | boolean   | null:false                       |
 | timestamps  | datetime  |                                  |
 
@@ -51,16 +49,6 @@
 | author_id   | integer   | null:false, indexed              |
 | body        | text      | null:false                       |
 | timestamps  | datetime  |                                  |
-
-### boosts
-| column name | data type | info                             |
-|-------------|-----------|----------------------------------|
-| id          | integer   | null:false, unique:true, indexed |
-| author_id   | integer   | null:false, indexed              |
-| message_id  | integer   | null:false, indexed              |
-| body        | string    | null:false                       |
-| timestamps  | datetime  |                                  |
-
 
 ## Schedule
 ### events
@@ -80,9 +68,9 @@
 |--------------|-----------|----------------------------------|
 | id           | integer   | null:false, unique:true, indexed |
 | user_id      | integer   | null:false, indexed              |
-| _subscribable_ | reference | polymorphic: true                |
+| _subscribable_ | reference | polymorphic: true              |
 | timestamps  | datetime  |                                  |
-* todo items, todo lists, todo items, messages, and schedule are _subscribable_
+* projects, events and comments are _subscribable_
 
 ### assignments
 | column name | data type | info                             |
@@ -91,16 +79,27 @@
 | user_id     | integer   | null:false, indexed              |
 | _assignable_  | reference | polymorphic: true                |
 | timestamps  | datetime  |                                  |
-* todo items, todo lists, todo items, messages, and schedule are _assignable_ 
+* todo items and events are _assignable_ 
 
 ### comments
 | column name | data type | info                             |
 |-------------|-----------|----------------------------------|
 | id          | integer   | null:false, unique:true, indexed |
-| user_id     | integer   | null:false, indexed              |
+| author_id     | integer   | null:false, indexed              |
+| body     | text   | null:false              |
 | _commentable_ | reference | polymorphic: true                |
 | timestamps  | datetime  |                                  |
-* todo items, todo lists, todo items, messages, and schedule are _commentable_
+* todo lists, todo items, messages, and events are _commentable_
+
+### boosts
+| column name | data type | info                             |
+|-------------|-----------|----------------------------------|
+| id          | integer   | null:false, unique:true, indexed |
+| author_id   | integer   | null:false, indexed              |
+| body        | string    | null:false                       |
+| boostable   | reference | polymorphic: true                |
+| timestamps  | datetime  |                                  |
+* messages, events, and comments are _boostable_
 
 ## Recent Updates Displayed at bottom of page
 * Project Activity from timestamps info
