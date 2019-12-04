@@ -75,9 +75,32 @@
 | timestamps  | datetime  |                                  |
 
 ## Poloymorphic Associations:
-* subscribable to todo items, todo lists, messages, schedule
-* assignable to todo items, todo lists, messages, schedule
-* commentable on todo items, todo lists, messages, schedule
+### subscriptions
+| column name  | data type | info                             |
+|--------------|-----------|----------------------------------|
+| id           | integer   | null:false, unique:true, indexed |
+| user_id      | integer   | null:false, indexed              |
+| _subscribable_ | reference | polymorphic: true                |
+| timestamps  | datetime  |                                  |
+* todo items, todo lists, todo items, messages, and schedule are _subscribable_
+
+### assignments
+| column name | data type | info                             |
+|-------------|-----------|----------------------------------|
+| id          | integer   | null:false, unique:true, indexed |
+| user_id     | integer   | null:false, indexed              |
+| _assignable_  | reference | polymorphic: true                |
+| timestamps  | datetime  |                                  |
+* todo items, todo lists, todo items, messages, and schedule are _assignable_ 
+
+### comments
+| column name | data type | info                             |
+|-------------|-----------|----------------------------------|
+| id          | integer   | null:false, unique:true, indexed |
+| user_id     | integer   | null:false, indexed              |
+| _commentable_ | reference | polymorphic: true                |
+| timestamps  | datetime  |                                  |
+* todo items, todo lists, todo items, messages, and schedule are _commentable_
 
 ## Recent Updates Displayed at bottom of page
 * Project Activity from timestamps info
