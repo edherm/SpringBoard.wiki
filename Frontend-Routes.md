@@ -14,5 +14,8 @@ Routes will render below the Header/Navigation
 * `/projects`
     * `ProjectsIndex`
         * `ProjectsIndexItem`
-#### Under construction below
-* `/`
+#### Under construction below this point
+* `/todo_lists`
+* `/todo`
+* `/messages`
+* `/events`
