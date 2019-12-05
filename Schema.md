@@ -74,7 +74,7 @@
 * todo lists, todo items, messages, and events are _commentable_
 
 
-##Potential Bonus:
+## Potential Bonus:
 ### assignments
 | column name | data type | info                             |
 |-------------|-----------|----------------------------------|
