@@ -1,8 +1,8 @@
 The springboard component layout:
-* Root
-    * App
-        * Header/Navigation
-        * Main
+* `Root`
+    * `App`
+        * `Header/Navigation`
+        * `Main`
 
 Routes will render below the Header/Navigation
 * `/`
