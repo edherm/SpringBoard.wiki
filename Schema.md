@@ -25,7 +25,7 @@
 | id          | integer   | null:false, unique:true, indexed |
 | name        | string    | null:false, indexed              |
 | details     | text      |                                  |
-| author_id   | integer   | null:false, indexed              |
+| project_id  | integer   | null:false, indexed              |
 | timestamps  | datetime  |                                  |
 
 ### todo
@@ -33,9 +33,9 @@
 |-------------|-----------|----------------------------------|
 | id          | integer   | null:false, unique:true, indexed |
 | description | string    | null:false, indexed              |
-| author_id   | integer   | null:false, indexed              |
+| todo_id     | integer   | null:false, indexed              |
 | notes       | string    |                                  |
-| due         | integer  |  foreign key (points to event), indexed    |
+| due         | integer   |  foreign key (points to event), indexed    |
 | complete    | boolean   | null:false                       |
 | timestamps  | datetime  |                                  |
 
@@ -46,7 +46,7 @@
 | id          | integer   | null:false, unique:true, indexed |
 | title       | string    | null:false, indexed              |
 | category    | string    | indexed                          |
-| author_id   | integer   | null:false, indexed              |
+| project_id  | integer   | null:false, indexed              |
 | body        | text      | null:false                       |
 | timestamps  | datetime  |                                  |
 
@@ -59,19 +59,10 @@
 | start       | datetime  | null:false                       |
 | end         | datetime  | null:false                       |
 | notes       | text      |                                  |
-| author_id   | integer   | null:false                       |
+| project_id  | integer   | null:false                       |
 | timestamps  | datetime  |                                  |
 
 ## Poloymorphic Associations:
-### assignments
-| column name | data type | info                             |
-|-------------|-----------|----------------------------------|
-| id          | integer   | null:false, unique:true, indexed |
-| user_id     | integer   | null:false, indexed              |
-| _assignable_  | reference | polymorphic: true                |
-| timestamps  | datetime  |                                  |
-* todo items and events are _assignable_ 
-
 ### comments
 | column name | data type | info                             |
 |-------------|-----------|----------------------------------|
@@ -81,6 +72,17 @@
 | _commentable_ | reference | polymorphic: true                |
 | timestamps  | datetime  |                                  |
 * todo lists, todo items, messages, and events are _commentable_
+
+
+##Potential Bonus:
+### assignments
+| column name | data type | info                             |
+|-------------|-----------|----------------------------------|
+| id          | integer   | null:false, unique:true, indexed |
+| user_id     | integer   | null:false, indexed              |
+| _assignable_  | reference | polymorphic: true              |
+| timestamps  | datetime  |                                  |
+* todo items and events are _assignable_ 
 
 ### subscriptions
 | column name  | data type | info                             |
