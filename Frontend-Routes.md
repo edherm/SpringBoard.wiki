@@ -19,7 +19,7 @@ Routes will render below the Header/Navigation
             * `TodoListsIndex`
             * `./:todo_list_id
                 * `TodoList`
-                * `./:todo_id
+                * `./:todo_id`
                     * `Todo`
         * `./messages`
             * `MessagesIndex`
@@ -27,5 +27,5 @@ Routes will render below the Header/Navigation
                 * `Message`
         * `./events`
             * `EventsIndex`
-            * `./:event_id
+            * `./:event_id`
                 * `Event`
