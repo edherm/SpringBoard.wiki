@@ -13,7 +13,7 @@ Routes will render below the Header/Navigation
     * `SessionForm`
 * `/:user_id/projects`
     * `ProjectsIndex`
-    * `./:project_id'
+    * `./:project_id`
         * `Project`
         * `./todo_lists`
             * `TodoListsIndex`
