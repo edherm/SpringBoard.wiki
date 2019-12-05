@@ -28,7 +28,7 @@
 | author_id   | integer   | null:false, indexed              |
 | timestamps  | datetime  |                                  |
 
-### todo_items
+### todo
 | column name | data type | info                             |
 |-------------|-----------|----------------------------------|
 | id          | integer   | null:false, unique:true, indexed |
