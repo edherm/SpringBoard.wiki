@@ -4,7 +4,7 @@ SpringBoard is a clone of BaseCamp, which is a project management and productivi
 
 ### 2. New account creation, login, and guest/demo login (12/10/2019, 2 days)
 
-### 3. To-do Lists (12/13/2019, 3 days)
+### 3. To-do Lists (12/12/2019, 3 days)
 * There are two view options: as list and as cards. Both options show all list's title, their items, and a completion ratio.
 * The individual list's title is a link to that to-do list where logged-in users can comment
 * Shows each to-do list's title, list items, completion ratio
@@ -14,17 +14,17 @@ SpringBoard is a clone of BaseCamp, which is a project management and productivi
 * Lists can be edited by their logged-in creators
 * Clicking on a list items opens an edit and discussion window
 
-### 4. Basecamp Home View (12/17/2019, 1 day)
+### 4. Basecamp Home View (12/15/2019, 2 days)
 * Displays and links to "cards" with a preview of the Message Board, To-dos, Schedule, and other features
 * Shows a list of Project Activity, tracked and updated each time a user makes a change in the project
 
-### 5. Message Board (12/14/2019, 2 days)
+### 5. Message Board (12/17/2019, 2 days)
 Logged-in users can:
 * Post a new message (with an optional category) with some text-formatting options
 * Read, add a "boost", and add to the discussion on previously posted messages
 * Additionally, authors of messages can edit their previously posted messages.
 
-### 6. Schedule (12/16/2019, 2 days)
+### 6. Schedule (12/19/2019, 2 days)
 Logged-in users can:
 * View a calendar of events for the project
 * Add events to the calendar
@@ -33,5 +33,5 @@ Logged-in users can:
 Additional features:
 * Clicking on an event opens an in depth view and the discussion for that event
 
-### 7. Production README (due date)
+### 7. Production README (12/20/2019, 1/2 day)
 
