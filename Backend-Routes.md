@@ -50,8 +50,3 @@
 * `POST api/projects/:project_id/comments` creates a comment
 * `PATCH api/projects/:project_id/comments/:id` edits the comment if you are the comment-author
 * `DELETE api/projects/:project_id/comments/:id` deletes the comment if you are the comment-author or commented-item-author
-
-### `boosts`
-* `POST api/projects/:project_id/boosts` creates a boost
-* `PATCH api/projects/:project_id/boosts/:id` edits the boost if you are the boost-author
-* `DELETE api/projects/:project_id/boosts/:id` deletes the boost if you are the boost-author
