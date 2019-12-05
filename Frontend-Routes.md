@@ -9,18 +9,23 @@ Routes will render below the Header/Navigation
     * `Landing page`
 * `/login`
     * `SessionForm`
-* `signup`
+* `/signup`
     * `SessionForm`
-* `/projects`
+* `/:user_id/projects`
     * `ProjectsIndex`
-        * `ProjectsIndexItem`
-* `/todo_lists`
-    * `TodoListsIndex`
-        * `TodoList`
-            *'Todo'
-* `/messages`
-    * `MessagesIndex`
-        * `Message`
-* `/events`
-    * `EventsIndex`
-        * `Event`
+    * `./:project_id'
+        * `Project`
+        * `./todo_lists`
+            * `TodoListsIndex`
+            * `./:todo_list_id
+                * `TodoList`
+                * `./:todo_id
+                    * `Todo`
+        * `./messages`
+            * `MessagesIndex`
+            * `./:message_id`
+                * `Message`
+        * `./events`
+            * `EventsIndex`
+            * `./:event_id
+                * `Event`
