@@ -7,4 +7,4 @@ Welcome to the SpringBoard wiki!
 * [Schema](https://github.com/edherm/SpringBoard/wiki/Schema)
 * [State Shape](https://github.com/edherm/SpringBoard/wiki/State-Shape)
 * [Backend Routes](https://github.com/edherm/SpringBoard/wiki/Backend-Routes/)
-* [Frontend Routes] (https://github.com/edherm/SpringBoard/wiki/Frontend-Routes)
+* [Frontend Routes](https://github.com/edherm/SpringBoard/wiki/Frontend-Routes)
