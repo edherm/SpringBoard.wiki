@@ -17,7 +17,7 @@ Routes will render below the Header/Navigation
         * `Project`
         * `./todo_lists`
             * `TodoListsIndex`
-            * `./:todo_list_id
+            * `./:todo_list_id`
                 * `TodoList`
                 * `./:todo_id`
                     * `Todo`
