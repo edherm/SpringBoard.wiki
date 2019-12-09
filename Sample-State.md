@@ -37,7 +37,6 @@
                 todo_list_id: 1,
                 body: "Call potential entertainers",
                 notes: "clown, magician, ribbon-dance-instructor",
-                due_event_id: "1",
                 complete: false
                 comment_ids: [5, 6, 7, 8]
             }
@@ -75,7 +74,10 @@
 
     },
     session: {
-
+        currentUser: {
+            email: "partyPlanner@gmail.com",
+            session_token: "fkjsdh2084fakjhasd238"
+        }
     },
     errors: {
 
