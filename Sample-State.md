@@ -6,6 +6,8 @@
                 id: 1,
                 name: "John",
                 email: "john@mail.com",
+                session_token: "flskjahf9827390hsdhaf89",
+                password_digest: "fkjashdkjfh2uiw",
                 led_project_ids: [1, 4],
                 authored_message_ids: [2, 7],
                 authored_comments_ids: [1, 3]
