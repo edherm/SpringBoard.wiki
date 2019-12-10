@@ -73,7 +73,10 @@
         }
     },
     ui: {
-
+        filters: {
+            ...
+        },
+        modal: // defaults to null, resets to a string of element being displayed
     },
     session: {
         currentUser: {
