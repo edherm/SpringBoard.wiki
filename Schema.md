@@ -16,6 +16,7 @@
 | id          | integer   | null:false, unique:true, indexed |
 | name        | string    | null:false, indexed              |
 | description | text      |                                  |
+| manager_id  | integer   | null:false, indexed              |
 | timestamps  | datetime  |                                  |
 
 ## Todo Lists
