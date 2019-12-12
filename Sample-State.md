@@ -18,7 +18,6 @@
                 id: 1,
                 name: "Operation: 9th birthday",
                 description: "This WILL be the best 9th birthday party this kiddo ever has.",
-                manager_id: 1,
                 todo_list_ids: [1, 2, 3, 4],
                 message_ids: [1, 2, 3, 4],
                 event_ids: [1, 2, 3, 4]
