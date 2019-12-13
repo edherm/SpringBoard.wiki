@@ -6,7 +6,7 @@ SpringBoard is a clone of BaseCamp, which is a project management and productivi
 
 ### 3. Basecamp Project Home View (12/12/2019, 2 days)
 * Displays and links to "cards" with a preview of the Message Board, To-dos, Schedule, and other features
-* Shows a list of Project Activity, tracked and updated each time a user makes a change in the project
+* Can create new projects
 
 ### 4. To-do Lists (12/15/2019, 3 days)
 * There are two view options: as list and as cards. Both options show all list's title, their items, and a completion ratio.
