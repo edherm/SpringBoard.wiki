@@ -85,6 +85,9 @@
     },
     errors: {
         session: {
+        
+        },
+        projects: {
         }
     }
 }
