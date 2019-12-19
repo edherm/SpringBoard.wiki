@@ -28,7 +28,7 @@
                 id: 1,
                 name: "Plan entertainment",
                 details: "",
-                todo_item_ids: [1, 2, 3, 4],
+                todo_ids: [1, 2, 3, 4],
                 comment_ids: [2, 3, 4, 9]
             }
         },
