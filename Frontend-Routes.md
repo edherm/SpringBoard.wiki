@@ -25,6 +25,8 @@ Routes will render below the Header/Navigation
                     * `Todo`
         * `./messages`
             * `MessagesIndex`
+            * `./new`
+                * `CreateMessageContainer`
             * `./:message_id`
                 * `Message`
         * `./events`
