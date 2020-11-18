@@ -21,8 +21,7 @@ SpringBoard is a clone of BaseCamp, which is a project management and productivi
 ### 5. Message Board (12/17/2019, 2 days)
 Logged-in users can:
 * Post a new message (with an optional category) with some text-formatting options
-* Read, add a "boost", and add to the discussion on previously posted messages
-* Additionally, authors of messages can edit their previously posted messages.
+* Authors of messages can edit their previously posted messages.
 
 ### 6. Schedule (12/19/2019, 2 days)
 Logged-in users can:
